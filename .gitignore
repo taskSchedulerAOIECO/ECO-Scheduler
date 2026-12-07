@@ -1,5 +1,11 @@
-# Object file
-*.o
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
 
-# Ada Library Information
-*.ali
+# File sistem Google Drive
+desktop.ini
+
+# Dataset mentah (terlalu besar untuk GitHub, disimpan di Google Drive)
+Dataset*/
+dataset/

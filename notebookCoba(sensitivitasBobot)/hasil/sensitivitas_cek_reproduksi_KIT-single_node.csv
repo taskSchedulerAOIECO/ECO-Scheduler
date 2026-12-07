@@ -1,0 +1,28 @@
+blok,algorithm,n,cocok,selisih_maks,identik
+Alibaba 300/20,ABC,30,30,0.0,True
+Alibaba 300/20,AO-IECO,30,30,0.0,True
+Alibaba 300/20,ECO,30,30,0.0,True
+Alibaba 300/20,GA,30,30,0.0,True
+Alibaba 300/20,GA + Min-Min,30,30,0.0,True
+Alibaba 300/20,IECO,30,30,0.0,True
+Alibaba 300/20,MPA,30,30,0.0,True
+Alibaba 300/20,Min-Min,1,1,0.0,True
+Alibaba 300/20,PSO,30,30,0.0,True
+Alibaba 500/20,ABC,30,30,4.440892098500626e-16,True
+Alibaba 500/20,AO-IECO,30,30,0.0,True
+Alibaba 500/20,ECO,30,30,0.0,True
+Alibaba 500/20,GA,30,30,0.0,True
+Alibaba 500/20,GA + Min-Min,30,30,0.0,True
+Alibaba 500/20,IECO,30,30,0.0,True
+Alibaba 500/20,MPA,30,30,0.0,True
+Alibaba 500/20,Min-Min,1,1,0.0,True
+Alibaba 500/20,PSO,30,30,0.0,True
+KIT 500/20,ABC,30,30,4.440892098500626e-16,True
+KIT 500/20,AO-IECO,30,30,0.0,True
+KIT 500/20,ECO,30,30,0.0,True
+KIT 500/20,GA,30,30,0.0,True
+KIT 500/20,GA + Min-Min,30,30,0.0,True
+KIT 500/20,IECO,30,30,0.0,True
+KIT 500/20,MPA,30,30,0.0,True
+KIT 500/20,Min-Min,1,1,0.0,True
+KIT 500/20,PSO,30,30,0.0,True
